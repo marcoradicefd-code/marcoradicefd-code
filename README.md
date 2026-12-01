@@ -6,6 +6,7 @@ Digital & Web Designer. Progetto e sviluppo siti, web app e animazioni 3D per il
 
 | Progetto | Cosa fa | Stack |
 |---|---|---|
+| [Fabbrica RiFRA 3D](https://github.com/marcoradicefd-code/rifra-fabbrica-3d-portfolio) | Fabbrica di cucine esplorabile in 3D, con grafica tutta generata dal codice e spot video | Three.js, WebGL, Blender |
 | [Fontealta](https://github.com/marcoradicefd-code/fontealta-website-portfolio) · [sito](https://www.fontealta.it) | Sito multilingua con visita interattiva all'officina | Next.js 16, Sanity, GSAP, next-intl |
 | [Preventivatore Coletta](https://github.com/marcoradicefd-code/coletta-preventivatore-portfolio) | Web app per i preventivi di un'ebanisteria: listini da Excel, clienti, PDF | React, Vite, Supabase con RLS |
 | [Distribuzione Defibrillatori](https://github.com/marcoradicefd-code/distribuzione-defibrillatori-portfolio) · [sito](https://www.distribuzionedefibrillatori.com) | Sito con corsi, blog e raccolta contatti | Next.js 16, Sanity, Tailwind CSS |
