@@ -13,7 +13,6 @@ Digital & Web Designer. Progetto e sviluppo siti, web app e animazioni 3D per il
 | [Motta Serramenti](https://github.com/marcoradicefd-code/motta-serramenti-portfolio) · [sito](https://motta-sito-finale.vercel.app) | Sito con video e animazioni legate allo scroll | Next.js 16, GSAP, Lenis |
 | [Patent Explorer](https://github.com/marcoradicefd-code/3d-Model-brevett) · [demo](https://3d-model-brevett.vercel.app) | Esploratore 3D di brevetti con modelli procedurali | React Three Fiber, Three.js |
 | [Creocasa](https://github.com/marcoradicefd-code/Creocasa) · [demo](https://creocasa.vercel.app) | Sito per un'agenzia immobiliare, editoriale e mobile-first | Next.js 15, GSAP, Lenis |
-| [Landing Cersaie 2026](https://github.com/marcoradicefd-code/fontealta-cersaie-landing-portfolio) | Landing bilingue per la fiera | Astro, Tailwind CSS 4, GSAP |
 | [Schermo TV](https://github.com/marcoradicefd-code/TRAMISSIONE-SCHERMO) | Ricevitore AirPlay per Fire TV | Kotlin, Android TV |
 
 ## Strumenti
